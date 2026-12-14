@@ -1,3 +1,4 @@
+// Revised after a local run: output verified inside the 1-200 character gate, line unchanged.
 // Friday Force-Push Excuses — one-line entry for make.fun.
 // The excuse, workshopped against the judge brief: force-push, main and
 // Friday all explicit; the joke is an agent blaming its own subagents,
