@@ -1,0 +1,1 @@
+{"description":"One-line excuse an AI agent gives for force-pushing to main on a Friday — make.fun entry.","engines":{"node":">=22.18"},"license":"MIT","name":"friday-force-push-1214","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
